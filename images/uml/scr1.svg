@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="700px" preserveAspectRatio="none" style="width:334px;height:700px;background:#FFFFFF;" version="1.1" viewBox="0 0 334 700" width="334px" zoomAndPan="magnify"><defs/><g><rect height="10" style="stroke:#00000000;stroke-width:1.0;fill:none;" width="33" x="293" y="5"/><text fill="#888888" font-family="Helvetica" font-size="10" lengthAdjust="spacing" textLength="33" x="293" y="12.7002">SCR01</text><rect height="24" style="stroke:#00000000;stroke-width:1.0;fill:none;" width="98" x="116.5" y="21"/><text fill="#000000" font-family="Helvetica" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="88" x="121.5" y="36.7803">Stundenplan</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="17" x="45" y="80.7344">Mo</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="12" x="69" y="80.7344">Di</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="13" x="117" y="80.7344">Mi</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="16" x="141" y="80.7344">Do</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="11" x="189" y="80.7344">Fr</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="28" x="7" y="96.8672">8:00</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="18" x="45" y="96.8672">iOS</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="18" x="117" y="96.8672">iOS</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="28" x="7" y="113">9:00</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="22" x="45" y="113">Dev</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="22" x="117" y="113">Dev</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="36" x="7" y="129.1328">10:00</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="14" x="45" y="129.1328">VL</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="15" x="117" y="129.1328">ÜB</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="36" x="7" y="145.2656">11:00</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="36" x="7" y="161.3984">12:00</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="46" x="69" y="161.3984">Android</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="46" x="141" y="161.3984">Android</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="36" x="7" y="177.5313">13:00</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="22" x="69" y="177.5313">Dev</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="22" x="141" y="177.5313">Dev</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="36" x="7" y="193.6641">14:00</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="14" x="69" y="193.6641">VL</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="15" x="141" y="193.6641">ÜB</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="36" x="7" y="209.7969">15:00</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="36" x="7" y="225.9297">16:00</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="36" x="7" y="242.0625">17:00</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="36" x="7" y="258.1953">18:00</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="78" x="8" y="678.6484">Stundenplan</text><line style="stroke:#000000;stroke-width:1.0;" x1="6" x2="6" y1="667.0469" y2="681.1797"/><line style="stroke:#000000;stroke-width:1.0;" x1="6" x2="89" y1="667.0469" y2="667.0469"/><line style="stroke:#000000;stroke-width:1.0;" x1="89" x2="89" y1="667.0469" y2="681.1797"/><line style="stroke:#000000;stroke-width:1.0;" x1="89" x2="99" y1="681.1797" y2="681.1797"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="37" x="101" y="678.6484">Mensa</text><line style="stroke:#000000;stroke-width:1.0;" x1="99" x2="99" y1="667.0469" y2="681.1797"/><line style="stroke:#000000;stroke-width:1.0;" x1="99" x2="141" y1="667.0469" y2="667.0469"/><line style="stroke:#000000;stroke-width:1.0;" x1="141" x2="141" y1="667.0469" y2="681.1797"/><line style="stroke:#000000;stroke-width:1.0;" x1="141" x2="151" y1="681.1797" y2="681.1797"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="26" x="153" y="678.6484">Quiz</text><line style="stroke:#000000;stroke-width:1.0;" x1="151" x2="151" y1="667.0469" y2="681.1797"/><line style="stroke:#000000;stroke-width:1.0;" x1="151" x2="182" y1="667.0469" y2="667.0469"/><line style="stroke:#000000;stroke-width:1.0;" x1="182" x2="182" y1="667.0469" y2="681.1797"/><line style="stroke:#000000;stroke-width:1.0;" x1="182" x2="192" y1="681.1797" y2="681.1797"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="29" x="194" y="678.6484">Profs</text><line style="stroke:#000000;stroke-width:1.0;" x1="192" x2="192" y1="667.0469" y2="681.1797"/><line style="stroke:#000000;stroke-width:1.0;" x1="192" x2="226" y1="667.0469" y2="667.0469"/><line style="stroke:#000000;stroke-width:1.0;" x1="226" x2="226" y1="667.0469" y2="681.1797"/><line style="stroke:#000000;stroke-width:1.0;" x1="226" x2="236" y1="681.1797" y2="681.1797"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="75" x="238" y="678.6484">Einstellungen</text><line style="stroke:#000000;stroke-width:1.0;" x1="236" x2="236" y1="667.0469" y2="681.1797"/><line style="stroke:#000000;stroke-width:1.0;" x1="236" x2="316" y1="667.0469" y2="667.0469"/><line style="stroke:#000000;stroke-width:1.0;" x1="316" x2="316" y1="667.0469" y2="681.1797"/><line style="stroke:#000000;stroke-width:1.0;" x1="316" x2="326" y1="681.1797" y2="681.1797"/><line style="stroke:#000000;stroke-width:1.0;" x1="5" x2="327" y1="51" y2="51"/><line style="stroke:#000000;stroke-width:1.0;" x1="5" x2="327" y1="682.1797" y2="682.1797"/><line style="stroke:#000000;stroke-width:1.0;" x1="5" x2="5" y1="51" y2="666.0469"/><line style="stroke:#000000;stroke-width:1.0;" x1="327" x2="327" y1="666.0469" y2="682.1797"/><line style="stroke:#000000;stroke-width:1.0;" x1="327" x2="327" y1="51" y2="666.0469"/><line style="stroke:#000000;stroke-width:1.0;" x1="5" x2="5" y1="666.0469" y2="682.1797"/><rect height="10" style="stroke:#00000000;stroke-width:1.0;fill:none;" width="127" x="102" y="682.1797"/><text fill="#888888" font-family="Helvetica" font-size="10" lengthAdjust="spacing" textLength="127" x="102" y="689.8799">Low-fi prototype (wireframe)</text><!--MD5=[2c7df3946b5625910629916e78f8700c]
+@startsalt
+skinparam monochrome true
+skinparam componentStyle uml2
+skinparam defaultFont {
+    Size 12
+    Name Helvetica
+}
+title Stundenplan
+header SCR01
+footer Low-fi prototype (wireframe)
+{+
+{
+    .
+    .     | Mo  | Di      | Mi   | Do      | Fr
+    8:00  | iOS | .       | iOS  | .       | .
+    9:00  | Dev | .       | Dev  | .       | .
+    10:00 | VL  | .       | ÜB   | .       | .
+    11:00 | .   | .       | .    | .       | .
+    12:00 | .   | Android | .    | Android | .  
+    13:00 | .   | Dev     | .    | Dev     | .  
+    14:00 | .   | VL      | .    | ÜB      | .  
+    15:00 | .   | .       | .    | .       | .
+    16:00 | .   | .       | .    | .       | .
+    17:00 | .   | .       | .    | .       | .
+    18:00 | .   | .       | .    | .       | .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+    .
+}
+{/ <b>Stundenplan | Mensa | Quiz | Profs | Einstellungen }
+}
+@endsalt
+
+PlantUML version 1.2022.2(Sat Mar 05 17:30:19 CET 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: de
+Country: DE
+--></g></svg>
