@@ -1,23 +1,22 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="187px" preserveAspectRatio="none" style="width:308px;height:187px;" version="1.1" viewBox="0 0 308 187" width="308px" zoomAndPan="magnify"><defs><filter height="300%" id="f1dmrwksn1upfb" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><ellipse cx="153.5" cy="20" fill="#000000" filter="url(#f1dmrwksn1upfb)" rx="10" ry="10" style="stroke: none; stroke-width: 1.0;"/><rect fill="#F8F8F8" filter="url(#f1dmrwksn1upfb)" height="32" rx="12.5" ry="12.5" style="stroke: #383838; stroke-width: 1.5;" width="287" x="10" y="50"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="267" x="20" y="69.2402">Nutzer wählt Namen für die anzulegende Gruppe</text><rect fill="#F8F8F8" filter="url(#f1dmrwksn1upfb)" height="32" rx="12.5" ry="12.5" style="stroke: #383838; stroke-width: 1.5;" width="140" x="83.5" y="102"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="120" x="93.5" y="121.2402">Nutzer legt Gruppe an</text><ellipse cx="153.5" cy="165" fill="#FFFFFF" filter="url(#f1dmrwksn1upfb)" rx="11" ry="11" style="stroke: #000000; stroke-width: 1.0;"/><ellipse cx="153.5" cy="165" fill="#000000" rx="6" ry="6" style="stroke: #7F7F7F; stroke-width: 1.0;"/><line style="stroke: #383838; stroke-width: 1.5;" x1="153.5" x2="153.5" y1="30" y2="50"/><polygon fill="#383838" points="149.5,40,153.5,50,157.5,40,153.5,44" style="stroke: #383838; stroke-width: 1.0;"/><line style="stroke: #383838; stroke-width: 1.5;" x1="153.5" x2="153.5" y1="82" y2="102"/><polygon fill="#383838" points="149.5,92,153.5,102,157.5,92,153.5,96" style="stroke: #383838; stroke-width: 1.0;"/><line style="stroke: #383838; stroke-width: 1.5;" x1="153.5" x2="153.5" y1="134" y2="154"/><polygon fill="#383838" points="149.5,144,153.5,154,157.5,144,153.5,148" style="stroke: #383838; stroke-width: 1.0;"/><!--
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="187px" preserveAspectRatio="none" style="width:517px;height:187px;background:#FFFFFF;" version="1.1" viewBox="0 0 517 187" width="517px" zoomAndPan="magnify"><defs/><g><ellipse cx="258.5" cy="20" fill="#222222" rx="10" ry="10" style="stroke:#222222;stroke-width:1.0;"/><rect fill="#F1F1F1" height="32" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="242" x="137.5" y="50"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="222" x="147.5" y="69.2402">Nutzer wählt gewünschten Professor aus</text><rect fill="#F1F1F1" height="32" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="495" x="11" y="102"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="475" x="21" y="121.2402">Basisinformationen sind verfügbar (Fachgebiet, E-Mail, Raumnummer, Telefonnummer)</text><ellipse cx="258.5" cy="165" rx="11" ry="11" style="stroke:#222222;stroke-width:1.0;fill:none;"/><ellipse cx="258.5" cy="165" fill="#222222" rx="6" ry="6" style="stroke:#111111;stroke-width:1.0;"/><line style="stroke:#181818;stroke-width:1.0;" x1="258.5" x2="258.5" y1="30" y2="50"/><polygon fill="#181818" points="254.5,40,258.5,50,262.5,40,258.5,44" style="stroke:#181818;stroke-width:1.0;"/><line style="stroke:#181818;stroke-width:1.0;" x1="258.5" x2="258.5" y1="82" y2="102"/><polygon fill="#181818" points="254.5,92,258.5,102,262.5,92,258.5,96" style="stroke:#181818;stroke-width:1.0;"/><line style="stroke:#181818;stroke-width:1.0;" x1="258.5" x2="258.5" y1="134" y2="154"/><polygon fill="#181818" points="254.5,144,258.5,154,262.5,144,258.5,148" style="stroke:#181818;stroke-width:1.0;"/><!--MD5=[79a6904299b07439f20458d3acfc8de9]
 @startuml
 skinparam monochrome true
-skinparam defaultFontSize 12
 skinparam componentStyle uml2
-skinparam defaultFontName Helvetica
+skinparam defaultFont {
+    Size 12
+    Name Helvetica
+}
 
 start
-:Nutzer wählt Namen für die anzulegende Gruppe;
-:Nutzer legt Gruppe an;
+:Nutzer wählt gewünschten Professor aus;
+:Basisinformationen sind verfügbar (Fachgebiet, E-Mail, Raumnummer, Telefonnummer);
 stop
 @enduml
 
-PlantUML version 1.2019.05(Sat Apr 20 18:45:36 CEST 2019)
+PlantUML version 1.2022.2(Sat Mar 05 17:30:19 CET 2022)
 (GPL source distribution)
-Java Runtime: Java(TM) SE Runtime Environment
-JVM: Java HotSpot(TM) 64-Bit Server VM
-Java Version: 1.8.0_131-b11
-Operating System: Mac OS X
-OS Version: 10.14.4
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
 Default Encoding: UTF-8
 Language: de
 Country: DE

@@ -1,9 +1,47 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="507px" preserveAspectRatio="none" style="width:227px;height:507px;" version="1.1" viewBox="0 0 227 507" width="227px" zoomAndPan="magnify"><defs><filter height="300%" id="fnouslqbfh49k" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--class QuizView--><rect fill="#F8F8F8" filter="url(#fnouslqbfh49k)" height="58" id="QuizView" style="stroke: #383838; stroke-width: 1.5;" width="160" x="40" y="24"/><ellipse cx="96" cy="39" fill="#C2C2C2" rx="10" ry="10" style="stroke: #383838; stroke-width: 1.0;"/><path d="M97.834,43.248 Q97.4238,43.459 96.9727,43.5645 Q96.5215,43.6699 96.0234,43.6699 Q94.2539,43.6699 93.3223,42.5039 Q92.3906,41.3379 92.3906,39.1348 Q92.3906,36.9258 93.3223,35.7598 Q94.2539,34.5938 96.0234,34.5938 Q96.5215,34.5938 96.9785,34.6992 Q97.4355,34.8047 97.834,35.0156 L97.834,36.9375 Q97.3887,36.5273 96.9697,36.3369 Q96.5508,36.1465 96.1055,36.1465 Q95.1563,36.1465 94.6729,36.8994 Q94.1895,37.6523 94.1895,39.1348 Q94.1895,40.6113 94.6729,41.3643 Q95.1563,42.1172 96.1055,42.1172 Q96.5508,42.1172 96.9697,41.9268 Q97.3887,41.7363 97.834,41.3262 Z "/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="40" x="115" y="42.2402">Quiz UI</text><line style="stroke: #383838; stroke-width: 1.5;" x1="41" x2="199" y1="54" y2="54"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="148" x="46" y="67.2402">QuizViewModel viewModel</text><line style="stroke: #383838; stroke-width: 1.5;" x1="41" x2="199" y1="74" y2="74"/><!--class StatisticsView--><rect fill="#F8F8F8" filter="url(#fnouslqbfh49k)" height="58" id="StatisticsView" style="stroke: #383838; stroke-width: 1.5;" width="160" x="22" y="142"/><ellipse cx="66.5" cy="157" fill="#C2C2C2" rx="10" ry="10" style="stroke: #383838; stroke-width: 1.0;"/><path d="M68.334,161.248 Q67.9238,161.459 67.4727,161.5645 Q67.0215,161.6699 66.5234,161.6699 Q64.7539,161.6699 63.8223,160.5039 Q62.8906,159.3379 62.8906,157.1348 Q62.8906,154.9258 63.8223,153.7598 Q64.7539,152.5938 66.5234,152.5938 Q67.0215,152.5938 67.4785,152.6992 Q67.9355,152.8047 68.334,153.0156 L68.334,154.9375 Q67.8887,154.5273 67.4697,154.3369 Q67.0508,154.1465 66.6055,154.1465 Q65.6563,154.1465 65.1729,154.8994 Q64.6895,155.6523 64.6895,157.1348 Q64.6895,158.6113 65.1729,159.3643 Q65.6563,160.1172 66.6055,160.1172 Q67.0508,160.1172 67.4697,159.9268 Q67.8887,159.7363 68.334,159.3262 Z "/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="63" x="85.5" y="160.2402">Statistics UI</text><line style="stroke: #383838; stroke-width: 1.5;" x1="23" x2="181" y1="172" y2="172"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="148" x="28" y="185.2402">QuizViewModel viewModel</text><line style="stroke: #383838; stroke-width: 1.5;" x1="23" x2="181" y1="192" y2="192"/><!--class QuizViewModel--><rect fill="#F8F8F8" filter="url(#fnouslqbfh49k)" height="106" id="QuizViewModel" style="stroke: #383838; stroke-width: 1.5;" width="137" x="57.5" y="260"/><ellipse cx="80.95" cy="275" fill="#C2C2C2" rx="10" ry="10" style="stroke: #383838; stroke-width: 1.0;"/><path d="M82.784,279.248 Q82.3738,279.459 81.9227,279.5645 Q81.4715,279.6699 80.9734,279.6699 Q79.2039,279.6699 78.2723,278.5039 Q77.3406,277.3379 77.3406,275.1348 Q77.3406,272.9258 78.2723,271.7598 Q79.2039,270.5938 80.9734,270.5938 Q81.4715,270.5938 81.9285,270.6992 Q82.3855,270.8047 82.784,271.0156 L82.784,272.9375 Q82.3387,272.5273 81.9197,272.3369 Q81.5008,272.1465 81.0555,272.1465 Q80.1063,272.1465 79.6229,272.8994 Q79.1395,273.6523 79.1395,275.1348 Q79.1395,276.6113 79.6229,277.3643 Q80.1063,278.1172 81.0555,278.1172 Q81.5008,278.1172 81.9197,277.9268 Q82.3387,277.7363 82.784,277.3262 Z "/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="86" x="96.05" y="278.2402">QuizViewModel</text><line style="stroke: #383838; stroke-width: 1.5;" x1="58.5" x2="193.5" y1="290" y2="290"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="111" x="63.5" y="303.2402">Question[] questions</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="125" x="63.5" y="315.2402">int answeredQuestions</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="100" x="63.5" y="327.2402">int correctAnswers</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="89" x="63.5" y="339.2402">int falseAnswers</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="114" x="63.5" y="351.2402">int skippedQuestions</text><line style="stroke: #383838; stroke-width: 1.5;" x1="58.5" x2="193.5" y1="358" y2="358"/><!--class Question--><rect fill="#F8F8F8" filter="url(#fnouslqbfh49k)" height="70" id="Question" style="stroke: #383838; stroke-width: 1.5;" width="79" x="86.5" y="426"/><ellipse cx="100.5" cy="441" fill="#C2C2C2" rx="10" ry="10" style="stroke: #383838; stroke-width: 1.0;"/><path d="M102.334,445.248 Q101.9238,445.459 101.4727,445.5645 Q101.0215,445.6699 100.5234,445.6699 Q98.7539,445.6699 97.8223,444.5039 Q96.8906,443.3379 96.8906,441.1348 Q96.8906,438.9258 97.8223,437.7598 Q98.7539,436.5938 100.5234,436.5938 Q101.0215,436.5938 101.4785,436.6992 Q101.9355,436.8047 102.334,437.0156 L102.334,438.9375 Q101.8887,438.5273 101.4697,438.3369 Q101.0508,438.1465 100.6055,438.1465 Q99.6563,438.1465 99.1729,438.8994 Q98.6895,439.6523 98.6895,441.1348 Q98.6895,442.6113 99.1729,443.3643 Q99.6563,444.1172 100.6055,444.1172 Q101.0508,444.1172 101.4697,443.9268 Q101.8887,443.7363 102.334,443.3262 Z "/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="49" x="113.5" y="444.2402">Question</text><line style="stroke: #383838; stroke-width: 1.5;" x1="87.5" x2="164.5" y1="456" y2="456"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="52" x="92.5" y="469.2402">string text</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="67" x="92.5" y="481.2402">bool answer</text><line style="stroke: #383838; stroke-width: 1.5;" x1="87.5" x2="164.5" y1="488" y2="488"/><!--link QuizView to QuizViewModel--><path d="M166.0303,91.7112 C179.6382,105.9593 192.8091,123.2433 200,142 C215.3432,182.0209 194.9801,226.4226 171.7621,259.9492 " fill="none" id="QuizView-QuizViewModel" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#FFFFFF" points="156.6077,82.3514,158.0455,89.4177,165.1212,90.8083,163.6834,83.742,156.6077,82.3514" style="stroke: #383838; stroke-width: 1.0;"/><!--link QuizViewModel to Question--><path d="M126,366.0134 C126,385.9198 126,408.035 126,425.9143 " fill="none" id="QuizViewModel-Question" style="stroke: #383838; stroke-width: 1.0;"/><!--link QuizView to StatisticsView--><path d="M115.5506,82.1685 C112.7813,100.3226 109.232,123.5902 106.4606,141.758 " fill="none" id="QuizView-StatisticsView" style="stroke: #383838; stroke-width: 1.0;"/><!--link StatisticsView to QuizViewModel--><path d="M109.0857,212.9239 C111.5708,227.6275 114.3959,244.3423 117.0158,259.8436 " fill="none" id="StatisticsView-QuizViewModel" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#FFFFFF" points="106.9147,200.0785,103.9706,206.6612,108.9146,211.9107,111.8587,205.328,106.9147,200.0785" style="stroke: #383838; stroke-width: 1.0;"/><!--
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="486px" preserveAspectRatio="none" style="width:400px;height:486px;background:#FFFFFF;" version="1.1" viewBox="0 0 400 486" width="400px" zoomAndPan="magnify"><defs/><g><!--MD5=[33547aab9a37fff93e77e1ef2ce5d818]
+cluster Ports--><g id="cluster_Ports"><path d="M8.5,94 L40.5,94 A3.75,3.75 0 0 1 43,96.5 L50,112 L151.5,112 A2.5,2.5 0 0 1 154,114.5 L154,338.5 A2.5,2.5 0 0 1 151.5,341 L8.5,341 A2.5,2.5 0 0 1 6,338.5 L6,96.5 A2.5,2.5 0 0 1 8.5,94 " style="stroke:#000000;stroke-width:1.5;fill:none;"/><line style="stroke:#000000;stroke-width:1.5;fill:none;" x1="6" x2="50" y1="112" y2="112"/><text fill="#000000" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="31" x="10" y="105.2402">Ports</text></g><!--MD5=[fc7123defb831ecdd44b2d9bcef6cceb]
+class Question--><g id="elem_Question"><rect codeLine="14" fill="#F1F1F1" height="58" id="Question" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="79" x="40.5" y="125"/><ellipse cx="54.5" cy="140" fill="#B1B1B1" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M52.0078,137.2754 L52.0078,135.752 L57.2168,135.752 L57.2168,137.2754 L55.4766,137.2754 L55.4766,142.9766 L57.2168,142.9766 L57.2168,144.5 L52.0078,144.5 L52.0078,142.9766 L53.748,142.9766 L53.748,137.2754 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="49" x="67.5" y="143.2402">Question</text><line style="stroke:#181818;stroke-width:0.5;" x1="41.5" x2="118.5" y1="155" y2="155"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="52" x="46.5" y="168.2402">string text</text><line style="stroke:#181818;stroke-width:0.5;" x1="41.5" x2="118.5" y1="175" y2="175"/></g><!--MD5=[037abba2f2126e6ba378c09a802abb8b]
+class YesNoQuestion--><g id="elem_YesNoQuestion"><rect codeLine="19" fill="#F1F1F1" height="58" id="YesNoQuestion" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="116" x="22" y="267"/><ellipse cx="36" cy="282" fill="#B1B1B1" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M33.5078,279.2754 L33.5078,277.752 L38.7168,277.752 L38.7168,279.2754 L36.9766,279.2754 L36.9766,284.9766 L38.7168,284.9766 L38.7168,286.5 L33.5078,286.5 L33.5078,284.9766 L35.248,284.9766 L35.248,279.2754 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="86" x="49" y="285.2402">YesNoQuestion</text><line style="stroke:#181818;stroke-width:0.5;" x1="23" x2="137" y1="297" y2="297"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="67" x="28" y="310.2402">bool answer</text><line style="stroke:#181818;stroke-width:0.5;" x1="23" x2="137" y1="317" y2="317"/></g><!--MD5=[16b5e0add17d6c8d980f13251b6ea543]
+class QuizView--><g id="elem_QuizView"><rect codeLine="26" fill="#F1F1F1" height="58" id="QuizView" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="160" x="212" y="7"/><ellipse cx="268" cy="22" fill="#C2C2C2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M269.834,26.248 Q269.4238,26.459 268.9727,26.5645 Q268.5215,26.6699 268.0234,26.6699 Q266.2539,26.6699 265.3223,25.5039 Q264.3906,24.3379 264.3906,22.1348 Q264.3906,19.9258 265.3223,18.7598 Q266.2539,17.5938 268.0234,17.5938 Q268.5215,17.5938 268.9785,17.6992 Q269.4355,17.8047 269.834,18.0156 L269.834,19.9375 Q269.3887,19.5273 268.9697,19.3369 Q268.5508,19.1465 268.1055,19.1465 Q267.1563,19.1465 266.6729,19.8994 Q266.1895,20.6523 266.1895,22.1348 Q266.1895,23.6113 266.6729,24.3643 Q267.1563,25.1172 268.1055,25.1172 Q268.5508,25.1172 268.9697,24.9268 Q269.3887,24.7363 269.834,24.3262 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="40" x="287" y="25.2402">Quiz UI</text><line style="stroke:#181818;stroke-width:0.5;" x1="213" x2="371" y1="37" y2="37"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="148" x="218" y="50.2402">QuizViewModel viewModel</text><line style="stroke:#181818;stroke-width:0.5;" x1="213" x2="371" y1="57" y2="57"/></g><!--MD5=[01ffd3bda0d72754480f10275d61aa93]
+class StatisticsView--><g id="elem_StatisticsView"><rect codeLine="29" fill="#F1F1F1" height="58" id="StatisticsView" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="160" x="194" y="125"/><ellipse cx="238.5" cy="140" fill="#C2C2C2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M240.334,144.248 Q239.9238,144.459 239.4727,144.5645 Q239.0215,144.6699 238.5234,144.6699 Q236.7539,144.6699 235.8223,143.5039 Q234.8906,142.3379 234.8906,140.1348 Q234.8906,137.9258 235.8223,136.7598 Q236.7539,135.5938 238.5234,135.5938 Q239.0215,135.5938 239.4785,135.6992 Q239.9355,135.8047 240.334,136.0156 L240.334,137.9375 Q239.8887,137.5273 239.4697,137.3369 Q239.0508,137.1465 238.6055,137.1465 Q237.6563,137.1465 237.1729,137.8994 Q236.6895,138.6523 236.6895,140.1348 Q236.6895,141.6113 237.1729,142.3643 Q237.6563,143.1172 238.6055,143.1172 Q239.0508,143.1172 239.4697,142.9268 Q239.8887,142.7363 240.334,142.3262 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="63" x="257.5" y="143.2402">Statistics UI</text><line style="stroke:#181818;stroke-width:0.5;" x1="195" x2="353" y1="155" y2="155"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="148" x="200" y="168.2402">QuizViewModel viewModel</text><line style="stroke:#181818;stroke-width:0.5;" x1="195" x2="353" y1="175" y2="175"/></g><!--MD5=[0e75901ac05d9f83aecf7d19e4a7a71a]
+class QuizViewModel--><g id="elem_QuizViewModel"><rect codeLine="32" fill="#F1F1F1" height="106" id="QuizViewModel" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="160" x="194" y="243"/><ellipse cx="227.8" cy="258" fill="#C2C2C2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M229.634,262.248 Q229.2238,262.459 228.7727,262.5645 Q228.3215,262.6699 227.8234,262.6699 Q226.0539,262.6699 225.1223,261.5039 Q224.1906,260.3379 224.1906,258.1348 Q224.1906,255.9258 225.1223,254.7598 Q226.0539,253.5938 227.8234,253.5938 Q228.3215,253.5938 228.7785,253.6992 Q229.2355,253.8047 229.634,254.0156 L229.634,255.9375 Q229.1887,255.5273 228.7697,255.3369 Q228.3508,255.1465 227.9055,255.1465 Q226.9563,255.1465 226.4729,255.8994 Q225.9895,256.6523 225.9895,258.1348 Q225.9895,259.6113 226.4729,260.3643 Q226.9563,261.1172 227.9055,261.1172 Q228.3508,261.1172 228.7697,260.9268 Q229.1887,260.7363 229.634,260.3262 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="86" x="245.2" y="261.2402">QuizViewModel</text><line style="stroke:#181818;stroke-width:0.5;" x1="195" x2="353" y1="273" y2="273"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="148" x="200" y="286.2402">YesNoQuestion[] questions</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="125" x="200" y="298.2402">int answeredQuestions</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="100" x="200" y="310.2402">int correctAnswers</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="89" x="200" y="322.2402">int falseAnswers</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="114" x="200" y="334.2402">int skippedQuestions</text><line style="stroke:#181818;stroke-width:0.5;" x1="195" x2="353" y1="341" y2="341"/></g><!--MD5=[864a6c534ddbc526f6ec82792633a710]
+class ConcreteYesNoQuestion--><g id="elem_ConcreteYesNoQuestion"><rect codeLine="40" fill="#F1F1F1" height="70" id="ConcreteYesNoQuestion" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="116" x="205" y="409"/><ellipse cx="219" cy="424" fill="#C2C2C2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M220.834,428.248 Q220.4238,428.459 219.9727,428.5645 Q219.5215,428.6699 219.0234,428.6699 Q217.2539,428.6699 216.3223,427.5039 Q215.3906,426.3379 215.3906,424.1348 Q215.3906,421.9258 216.3223,420.7598 Q217.2539,419.5938 219.0234,419.5938 Q219.5215,419.5938 219.9785,419.6992 Q220.4355,419.8047 220.834,420.0156 L220.834,421.9375 Q220.3887,421.5273 219.9697,421.3369 Q219.5508,421.1465 219.1055,421.1465 Q218.1563,421.1465 217.6729,421.8994 Q217.1895,422.6523 217.1895,424.1348 Q217.1895,425.6113 217.6729,426.3643 Q218.1563,427.1172 219.1055,427.1172 Q219.5508,427.1172 219.9697,426.9268 Q220.3887,426.7363 220.834,426.3262 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="86" x="232" y="427.2402">YesNoQuestion</text><line style="stroke:#181818;stroke-width:0.5;" x1="206" x2="320" y1="439" y2="439"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="52" x="211" y="452.2402">string text</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="67" x="211" y="464.2402">bool answer</text><line style="stroke:#181818;stroke-width:0.5;" x1="206" x2="320" y1="471" y2="471"/></g><!--MD5=[624b412b8a2d8eebc6caafb58f5aad57]
+reverse link QuizView to QuizViewModel--><g id="link_QuizView_QuizViewModel"><path codeLine="45" d="M363.29,74.07 C366.63,77.73 369.59,81.7 372,86 C393.07,123.61 387.16,142.64 372,183 C363.73,205.01 348.96,225.52 333.35,242.82 " fill="none" id="QuizView-backto-QuizViewModel" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="none" points="353.64,65.11,355.3117,72.1247,362.4298,73.2795,360.758,66.2648,353.64,65.11" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[c3c57b7652e707b9486fb46146095d4f]
+link QuizViewModel to ConcreteYesNoQuestion--><g id="link_QuizViewModel_ConcreteYesNoQuestion"><path codeLine="46" d="M270.06,349.3 C268.57,369.1 266.91,391.11 265.57,408.83 " fill="none" id="QuizViewModel-ConcreteYesNoQuestion" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[421c2b787d506d2e90a9ae28638df13a]
+link QuizView to StatisticsView--><g id="link_QuizView_StatisticsView"><path codeLine="47" d="M287.64,65.08 C284.83,83.18 281.19,106.64 278.38,124.78 " fill="none" id="QuizView-StatisticsView" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[3028e5ec914b222360fd9f740e1b8d5a]
+reverse link StatisticsView to QuizViewModel--><g id="link_StatisticsView_QuizViewModel"><path codeLine="48" d="M274,196.57 C274,211.11 274,227.63 274,242.93 " fill="none" id="StatisticsView-backto-QuizViewModel" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="none" points="274,183.33,270,189.33,274,195.33,278,189.33,274,183.33" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[126114d01d7848852b11c7a97bc3cf15]
+reverse link Question to YesNoQuestion--><g id="link_Question_YesNoQuestion"><path codeLine="49" d="M80,203.52 C80,224.62 80,248.6 80,266.71 " fill="none" id="Question-backto-YesNoQuestion" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="none" points="73,203.33,80,183.33,87,203.33,73,203.33" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[c3876e522f1f652e96464816926b9412]
+reverse link YesNoQuestion to ConcreteYesNoQuestion--><g id="link_YesNoQuestion_ConcreteYesNoQuestion"><path codeLine="50" d="M130.96,337.65 C159.01,360.03 193.43,387.5 220.09,408.77 " fill="none" id="YesNoQuestion-backto-ConcreteYesNoQuestion" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="none" points="126.55,343.1,115.28,325.15,135.28,332.15,126.55,343.1" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[d731bd4cf1296921f3570b84ebbcbe4e]
 @startuml
 skinparam monochrome true
-skinparam defaultFontSize 12
 skinparam componentStyle uml2
-skinparam defaultFontName Helvetica
+skinparam defaultFont {
+    Size 12
+    Name Helvetica
+}
+
+package Ports {
+/'	class Choices << enumeration >> {
+		Boolean
+		Multiple
+	}
+
+	class Difficulty << enumeration >> {
+		Easy
+		Medium
+		Hard
+	}'/
+
+	interface Question {
+'		string category
+		string text
+	}
+
+	interface YesNoQuestion {
+		bool answer
+	}
+
+}
 
 together {
 class "Quiz UI" as QuizView {
@@ -13,32 +51,80 @@ class "Statistics UI" as StatisticsView {
 	QuizViewModel viewModel
 }
 class QuizViewModel {
-	Question[] questions
+	YesNoQuestion[] questions
 	int answeredQuestions
 	int correctAnswers
 	int falseAnswers
 	int skippedQuestions
 }
 
-class Question {
+class "YesNoQuestion" as ConcreteYesNoQuestion {
 	string text
 	bool answer
 }
 
 QuizView o- - QuizViewModel
-QuizViewModel - - Question
+QuizViewModel - - ConcreteYesNoQuestion
 QuizView - - StatisticsView
 StatisticsView o- - QuizViewModel
+Question <|- - YesNoQuestion
+YesNoQuestion <|- - ConcreteYesNoQuestion
 
 @enduml
 
-PlantUML version 1.2019.05(Sat Apr 20 18:45:36 CEST 2019)
+@startuml
+skinparam monochrome true
+skinparam componentStyle uml2
+skinparam defaultFont {
+    Size 12
+    Name Helvetica
+}
+
+package Ports {
+
+	interface Question {
+		string text
+	}
+
+	interface YesNoQuestion {
+		bool answer
+	}
+
+}
+
+together {
+class "Quiz UI" as QuizView {
+	QuizViewModel viewModel
+}
+class "Statistics UI" as StatisticsView {
+	QuizViewModel viewModel
+}
+class QuizViewModel {
+	YesNoQuestion[] questions
+	int answeredQuestions
+	int correctAnswers
+	int falseAnswers
+	int skippedQuestions
+}
+
+class "YesNoQuestion" as ConcreteYesNoQuestion {
+	string text
+	bool answer
+}
+
+QuizView o- - QuizViewModel
+QuizViewModel - - ConcreteYesNoQuestion
+QuizView - - StatisticsView
+StatisticsView o- - QuizViewModel
+Question <|- - YesNoQuestion
+YesNoQuestion <|- - ConcreteYesNoQuestion
+
+@enduml
+
+PlantUML version 1.2022.2(Sat Mar 05 17:30:19 CET 2022)
 (GPL source distribution)
-Java Runtime: Java(TM) SE Runtime Environment
-JVM: Java HotSpot(TM) 64-Bit Server VM
-Java Version: 1.8.0_131-b11
-Operating System: Mac OS X
-OS Version: 10.15.3
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
 Default Encoding: UTF-8
 Language: de
 Country: DE

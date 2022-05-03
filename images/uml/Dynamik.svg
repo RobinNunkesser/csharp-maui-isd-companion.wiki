@@ -1,63 +1,125 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="967px" preserveAspectRatio="none" style="width:684px;height:967px;" version="1.1" viewBox="0 0 684 967" width="684px" zoomAndPan="magnify"><defs><filter height="300%" id="f154kyqj979xxz" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--entity AC01--><ellipse cx="58.5" cy="354.473" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="8" ry="8" style="stroke: #383838; stroke-width: 2.0;"/><path d="M58.5,362.473 L58.5,389.473 M45.5,370.473 L71.5,370.473 M58.5,389.473 L45.5,404.473 M58.5,389.473 L71.5,404.473 " fill="none" filter="url(#f154kyqj979xxz)" style="stroke: #383838; stroke-width: 2.0;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="105" x="6" y="420.7132">AC01 Studierender</text><!--entity AC02--><ellipse cx="58.5" cy="560.473" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="8" ry="8" style="stroke: #383838; stroke-width: 2.0;"/><path d="M58.5,568.473 L58.5,595.473 M45.5,576.473 L71.5,576.473 M58.5,595.473 L45.5,610.473 M58.5,595.473 L71.5,610.473 " fill="none" filter="url(#f154kyqj979xxz)" style="stroke: #383838; stroke-width: 2.0;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="73" x="22" y="626.7132">AC02 Dozent</text><!--entity AC03--><ellipse cx="58.5" cy="224.473" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="8" ry="8" style="stroke: #383838; stroke-width: 2.0;"/><path d="M58.5,232.473 L58.5,259.473 M45.5,240.473 L71.5,240.473 M58.5,259.473 L45.5,274.473 M58.5,259.473 L71.5,274.473 " fill="none" filter="url(#f154kyqj979xxz)" style="stroke: #383838; stroke-width: 2.0;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="92" x="12.5" y="290.7132">AC03 Mitarbeiter</text><ellipse cx="280.7775" cy="704.1285" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="83.7775" ry="19.1555" style="stroke: #383838; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="150" x="205.7775" y="706.6285">UC01 Stundenplan abrufen</text><ellipse cx="281.2388" cy="186.2208" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="61.7388" ry="14.7478" style="stroke: #383838; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="101" x="230.7388" y="188.7208">UC02 Raumsuche</text><ellipse cx="281.0332" cy="112.7796" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="104.5332" ry="23.3066" style="stroke: #383838; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="194" x="184.0332" y="115.2796">UC03 Informieren über Professoren</text><ellipse cx="281.1476" cy="30.8025" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="102.1476" ry="22.8295" style="stroke: #383838; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="189" x="186.6476" y="33.3025">UC04 Studiumsfortschritt einsehen</text><ellipse cx="281.1176" cy="253.7965" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="79.6176" ry="18.3235" style="stroke: #383838; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="141" x="210.6176" y="256.2965">UC05 Mensaplan abrufen</text><ellipse cx="281.1039" cy="473.0938" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="86.1039" ry="19.6208" style="stroke: #383838; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="155" x="203.6039" y="475.5938">UC06 Lernplattform aufrufen</text><ellipse cx="281.0703" cy="862.187" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="86.5703" ry="19.7141" style="stroke: #383838; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="156" x="203.0703" y="864.687">UC07 Anlegen einer Gruppe</text><ellipse cx="281.1964" cy="628.8123" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="92.1964" ry="20.8393" style="stroke: #383838; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="168" x="197.1964" y="631.3123">UC08 Beitreten in eine Gruppe</text><ellipse cx="562.2405" cy="667.1211" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="111.2405" ry="24.6481" style="stroke: #383838; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="208" x="458.2405" y="669.6211">UC09 Kommunikation in einer Gruppe</text><ellipse cx="280.8" cy="782.833" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="109.8" ry="24.36" style="stroke: #383838; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="41" x="260.3" y="773.333">«Slice»</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="205" x="178.3" y="785.333">UCS09-01 Schreiben in einer Gruppe</text><ellipse cx="280.7925" cy="549.7315" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="99.2925" ry="22.2585" style="stroke: #383838; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacingAndGlyphs" textLength="41" x="260.2925" y="540.2315">«Slice»</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="183" x="189.2925" y="552.2315">UCS09-02 Lesen in einer Gruppe</text><ellipse cx="281.1039" cy="399.0938" fill="#F8F8F8" filter="url(#f154kyqj979xxz)" rx="86.1039" ry="19.6208" style="stroke: #383838; stroke-width: 1.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="155" x="203.6039" y="401.5938">UC10 Neuigkeiten beziehen</text><!--link AC01 to UC02--><path d="M87.8656,344.399 C95.4698,333.619 103.6249,321.901 111,310.973 C138.517,270.201 131.596,247.415 171,217.973 C186.091,206.697 205.096,199.381 222.992,194.639 " fill="none" id="AC01-UC02" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="228.007,193.369,218.3006,191.7002,223.1599,194.5961,220.264,199.4555,228.007,193.369" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC01 to UC03--><path d="M90.2422,344.199 C97.5838,333.72 105.0177,322.196 111,310.973 C146.137,245.053 118.041,206.654 171,153.973 C180.238,144.784 191.732,137.623 203.761,132.052 " fill="none" id="AC01-UC03" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="208.576,129.916,198.7271,129.9089,204.0055,131.9434,201.9709,137.2217,208.576,129.916" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC01 to UC04--><path d="M91.4503,344.281 C98.6812,333.892 105.7608,322.391 111,310.973 C156.673,211.433 98.0887,153.693 171,71.973 C179.674,62.251 190.889,54.825 202.815,49.156 " fill="none" id="AC01-UC04" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="207.598,46.99,197.7494,47.0586,203.0432,49.0524,201.0493,54.3463,207.598,46.99" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC01 to UC05--><path d="M106.552,344.456 C125.795,329.399 148.737,312.794 171,299.973 C190.116,288.964 212.377,279.096 231.78,271.35 " fill="none" id="AC01-UC05" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="236.647,269.426,226.8068,269.0128,231.9968,271.2632,229.7464,276.4532,236.647,269.426" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC01 to UC06--><path d="M72.9631,423.628 C98.3498,497.513 152.413,650.383 171,667.973 C181.729,678.126 195.383,685.418 209.368,690.654 " fill="none" id="AC01-UC06" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="214.12,692.352,206.9901,685.5576,209.4114,690.67,204.2989,693.0914,214.12,692.352" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC01 to UC08--><path d="M71.3082,423.671 C86.9565,469.778 118.842,545.219 171,589.973 C182.237,599.615 196.034,606.937 209.986,612.477 " fill="none" id="AC01-UC08" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="214.72,614.288,207.7441,607.3355,210.0503,612.501,204.8848,614.8071,214.72,614.288" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC01 to UC09--><path d="M111.037,363.705 C179.961,340.15 303.596,310.626 391,361.973 C494.713,422.901 539.782,572.611 554.809,636.873 " fill="none" id="AC01-UC09" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="556.005,642.086,557.8873,632.4187,554.885,637.2131,550.0906,634.2107,556.005,642.086" style="stroke: #383838; stroke-width: 1.0;"/><!--link UCS0901 to UC09--><path d="M337.913,761.955 C355.011,755.387 373.832,748.014 391,740.973 C430.172,724.909 473.969,705.817 507.297,691.05 " fill="none" id="UCS0901-UC09" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="512.137,688.903,502.2881,688.8959,507.5665,690.9304,505.5319,696.2087,512.137,688.903" style="stroke: #383838; stroke-width: 1.0;"/><!--link UCS0902 to UC09--><path d="M334.644,569.041 C352.613,575.743 372.768,583.477 391,590.973 C430.898,607.377 475.391,627.329 508.848,642.673 " fill="none" id="UCS0902-UC09" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="513.703,644.903,507.1928,637.5126,509.159,642.8168,503.8549,644.783,513.703,644.903" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC01 to UCS0902--><path d="M86.4114,423.642 C106.831,451.139 137.106,486.832 171,509.973 C183.339,518.397 197.671,525.297 211.807,530.848 " fill="none" id="AC01-UCS0902" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="216.59,532.679,209.6141,525.7265,211.9203,530.892,206.7548,533.1981,216.59,532.679" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC01 to UC10--><path d="M111.197,387.49 C135.643,389.153 165.5,391.184 193.269,393.073 " fill="none" id="AC01-UC10" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="198.427,393.424,189.7198,388.8213,193.4386,393.084,189.1758,396.8028,198.427,393.424" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC01 to UC11--><path d="M111.17,409.502 C129.829,418.339 151.179,428.014 171,435.973 C188.375,442.949 207.632,449.775 225.066,455.626 " fill="none" id="AC01-UC11" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="229.932,457.25,222.6612,450.6066,225.1892,455.6671,220.1286,458.1951,229.932,457.25" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC02 to UC02--><path d="M74.0316,550.379 C84.7921,520.496 99.5157,478.389 111,440.973 C141.116,342.855 99.2546,291.367 171,217.973 C183.665,205.017 201.276,197.239 218.652,192.591 " fill="none" id="AC02-UC02" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="223.543,191.361,213.8391,189.6774,218.6941,192.5807,215.7907,197.4357,223.543,191.361" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC02 to UC05--><path d="M74.1733,550.256 C92.6942,502.933 127.457,422.654 171,361.973 C195.078,328.418 229.968,295.896 253.744,275.462 " fill="none" id="AC02-UC05" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="257.755,272.039,248.3121,274.8375,253.9513,275.2842,253.5045,280.9234,257.755,272.039" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC02 to UC06--><path d="M95.4722,619.187 C116.529,635.225 144.179,654.527 171,667.973 C186.661,675.824 204.419,682.528 220.987,687.947 " fill="none" id="AC02-UC06" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="226.087,689.588,218.7428,683.0258,221.3269,688.058,216.2947,690.642,226.087,689.588" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC02 to UC07--><path d="M68.1981,629.881 C81.5478,681.901 111.981,772.419 171,824.973 C182.129,834.883 196.024,842.1593 210.128,847.4951 " fill="none" id="AC02-UC07" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="214.915,849.2312,207.8175,842.403,210.2144,847.5269,205.0905,849.9238,214.915,849.2312" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC02 to UC08--><path d="M95.4179,596.326 C124.264,601.428 165.817,608.777 202.196,615.212 " fill="none" id="AC02-UC08" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="207.523,616.154,199.358,610.6465,202.5995,615.2825,197.9635,618.524,207.523,616.154" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC02 to UC09--><path d="M60.2881,629.661 C64.0532,698.124 82.7895,837.0254 171,898.9729 C251.017,955.1667 303.79,943.1863 391,898.9729 C475.781,855.9915 528.475,748.652 549.923,696.432 " fill="none" id="AC02-UC09" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="551.901,691.555,544.8129,698.3931,550.0226,696.1888,552.227,701.3985,551.901,691.555" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC02 to UCS0901--><path d="M80.2491,629.621 C99.6838,663.343 131.605,710.946 171,740.973 C181.917,749.294 194.681,756.151 207.553,761.737 " fill="none" id="AC02-UCS0901" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="212.296,763.737,205.5575,756.5542,207.6889,761.7942,202.4489,763.9256,212.296,763.737" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC02 to UCS0902--><path d="M95.4179,583.457 C123.1,578.435 162.486,571.291 197.771,564.89 " fill="none" id="AC02-UCS0902" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="202.945,563.951,193.3754,561.6223,198.0254,564.8438,194.8039,569.4937,202.945,563.951" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC02 to UC10--><path d="M79.2027,550.146 C98.2641,515.431 130.23,466.056 171,435.973 C183.641,426.645 198.798,419.557 213.732,414.213 " fill="none" id="AC02-UC10" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="218.784,412.467,208.9712,411.6255,214.0582,414.0999,211.5838,419.1869,218.784,412.467" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC02 to UC11--><path d="M95.4039,560.041 C116.438,543.602 144.09,523.806 171,509.973 C186.463,502.025 204.005,495.205 220.427,489.666 " fill="none" id="AC02-UC11" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="225.483,487.988,215.6812,487.026,220.7374,489.5627,218.2008,494.6189,225.483,487.988" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC03 to UC02--><path d="M104.712,239.072 C124.95,232.481 149.131,224.712 171,217.973 C192.371,211.387 216.195,204.357 236.106,198.569 " fill="none" id="AC03-UC02" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="241.08,197.125,231.3217,195.7927,236.2782,198.519,233.552,203.4755,241.08,197.125" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC03 to UC05--><path d="M104.6535,253.973 C130.976,253.973 165.011,253.973 196.083,253.973 " fill="none" id="AC03-UC05" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="201.444,253.973,192.444,249.973,196.444,253.973,192.444,257.973,201.444,253.973" style="stroke: #383838; stroke-width: 1.0;"/><!--link AC03 to UC10--><path d="M104.6535,283.666 C147.151,311.612 209.752,352.778 247.527,377.619 " fill="none" id="AC03-UC10" style="stroke: #383838; stroke-width: 1.0;"/><polygon fill="#383838" points="252.008,380.565,246.6864,372.2777,247.8305,377.8176,242.2905,378.9617,252.008,380.565" style="stroke: #383838; stroke-width: 1.0;"/><!--
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="682px" preserveAspectRatio="none" style="width:700px;height:682px;background:#FFFFFF;" version="1.1" viewBox="0 0 700 682" width="700px" zoomAndPan="magnify"><defs/><g><!--MD5=[76139374d29ed3e8b6619310ac1badcd]
+entity AC01--><g id="elem_AC01"><ellipse cx="58.5" cy="363" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;"/><path d="M58.5,371 L58.5,398 M45.5,379 L71.5,379 M58.5,398 L45.5,413 M58.5,398 L71.5,413 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="105" x="6" y="423.7402">AC01 Studierender</text></g><!--MD5=[4f736ef134883ad956ce24c8f5cba1b3]
+entity AC02--><g id="elem_AC02"><ellipse cx="58.5" cy="233" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;"/><path d="M58.5,241 L58.5,268 M45.5,249 L71.5,249 M58.5,268 L45.5,283 M58.5,268 L71.5,283 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="73" x="22" y="293.7402">AC02 Dozent</text></g><!--MD5=[532c055d432d5f0ebf0d9c95fccdd438]
+entity AC03--><g id="elem_AC03"><ellipse cx="58.5" cy="102" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;"/><path d="M58.5,110 L58.5,137 M45.5,118 L71.5,118 M58.5,137 L45.5,152 M58.5,137 L71.5,152 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="92" x="12.5" y="162.7402">AC03 Mitarbeiter</text></g><g id="elem_UC01"><ellipse cx="281.3771" cy="350.2754" fill="#F1F1F1" rx="89.3771" ry="20.2754" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="150" x="206.3771" y="351.5157">UC01 Stundenplan abrufen</text></g><g id="elem_UC02"><ellipse cx="281.6712" cy="272.7342" fill="#F1F1F1" rx="101.6712" ry="22.7342" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="176" x="193.6712" y="273.9745">UC02 Veranstaltung exportieren</text></g><g id="elem_UC03"><ellipse cx="281.6721" cy="195.4344" fill="#F1F1F1" rx="85.1721" ry="19.4344" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="141" x="211.1721" y="196.6746">UC03 Mensaplan abrufen</text></g><g id="elem_UC04"><ellipse cx="281.7419" cy="425.7484" fill="#F1F1F1" rx="84.2419" ry="19.2484" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="139" x="212.2419" y="426.9886">UC04 Quizfrage ansehen</text></g><g id="elem_UC05"><ellipse cx="281.6104" cy="500.6221" fill="#F1F1F1" rx="93.6104" ry="21.1221" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="159" x="202.1104" y="501.8623">UC05 Quizfrage beantworten</text></g><g id="elem_UC06"><ellipse cx="281.6577" cy="574.7315" fill="#F1F1F1" rx="79.1577" ry="18.2315" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="128" x="217.6577" y="575.9718">UC06 Statistik ansehen</text></g><g id="elem_UC07"><ellipse cx="281.28" cy="652.456" fill="#F1F1F1" rx="110.28" ry="24.456" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="194" x="184.28" y="653.6962">UC07 Informieren über Professoren</text></g><g id="elem_UC08"><ellipse cx="281.3821" cy="116.4764" fill="#F1F1F1" rx="107.8821" ry="23.9764" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="189" x="186.8821" y="117.7166">UC08 Anwendung personalisieren</text></g><g id="elem_UCS0801"><ellipse cx="573.3649" cy="32.673" fill="#F1F1F1" rx="121.3649" ry="26.673" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="41" x="552.8649" y="21.9132">«Slice»</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="217" x="464.8649" y="33.9132">UCS08-01 Unverträglichkeiten erfassen</text></g><g id="elem_UCS0802"><ellipse cx="573.4089" cy="116.5818" fill="#F1F1F1" rx="98.4089" ry="22.0818" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="41" x="551.7914" y="106.4963">«Slice»</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="169" x="487.7914" y="118.4963">UCS08-02 Semester einstellen</text></g><g id="elem_UCS0803"><ellipse cx="573.3613" cy="197.5723" fill="#F1F1F1" rx="108.3613" ry="24.0723" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="41" x="552.8613" y="186.8125">«Slice»</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="190" x="478.3613" y="198.8125">UCS08-03 Statusgruppe einstellen</text></g><!--MD5=[b3324b944e3913d3fe4e3eaec997d36a]
+link AC03 to UC03--><g id="link_AC03_UC03"><path d="M104.76,143.02 C139.2,153.3 186.82,167.52 223.8,178.57 " fill="none" id="AC03-to-UC03" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="228.72,180.04,221.2402,173.6328,223.9289,178.6098,218.9519,181.2986,228.72,180.04" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[2982a395a1176c22335d9ff9fa953b8b]
+link AC03 to UC08--><g id="link_AC03_UC08"><path d="M104.76,126.84 C124.33,125.69 148.15,124.29 171.86,122.89 " fill="none" id="AC03-to-UC08" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="176.92,122.59,167.696,119.1378,171.929,122.8903,168.1765,127.1233,176.92,122.59" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[24d3b84a1d584d68bc0b548b11e59451]
+link AC02 to UC01--><g id="link_AC02_UC01"><path d="M95.24,278.31 C116.92,288.82 145.27,302.07 171,312.5 C188.05,319.41 206.88,326.23 224.05,332.15 " fill="none" id="AC02-to-UC01" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="228.85,333.79,221.625,327.0968,224.1181,332.1746,219.0403,334.6678,228.85,333.79" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[cbdfdc28fe3c8fc942b676da43f86952]
+link AC02 to UC02--><g id="link_AC02_UC02"><path d="M95.01,262.43 C117.5,263.65 147.84,265.3 177.46,266.91 " fill="none" id="AC02-to-UC02" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="182.59,267.18,173.8208,262.6967,177.5974,266.9082,173.3859,270.6848,182.59,267.18" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[08f247cd719f11655442b2893a545d38]
+link AC02 to UC03--><g id="link_AC02_UC03"><path d="M95.01,250.06 C129.71,239.85 183.11,224.15 223.71,212.2 " fill="none" id="AC02-to-UC03" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="228.6,210.77,218.8364,209.4768,223.8039,212.1831,221.0975,217.1506,228.6,210.77" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[f972ddc9767ab1b1026130c6687cf9a4]
+link AC02 to UC08--><g id="link_AC02_UC08"><path d="M92.38,224.22 C113.25,202.85 141.76,176.57 171,158.5 C183.92,150.52 198.6,143.62 212.92,137.86 " fill="none" id="AC02-to-UC08" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="217.76,135.95,207.9207,135.516,213.1059,137.7774,210.8445,142.9626,217.76,135.95" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[9afc917d3cf5b634b54b24a303603f5f]
+link AC01 to UC01--><g id="link_AC01_UC01"><path d="M111.04,381.17 C139.24,376.07 174.7,369.65 205.89,364 " fill="none" id="AC01-to-UC01" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="210.85,363.11,201.2844,360.765,205.9288,363.9944,202.6994,368.6388,210.85,363.11" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[baefaaa9cc365a1609f1cba465551602]
+link AC01 to UC02--><g id="link_AC01_UC02"><path d="M105.25,354.45 C124.78,340.16 148.27,324.34 171,312.5 C185.48,304.96 201.7,298.2 217.13,292.47 " fill="none" id="AC01-to-UC02" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="221.9,290.73,212.0736,290.0657,217.2044,292.4479,214.8222,297.5787,221.9,290.73" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[fc3f25cdd8052ab006553b56eb99b8b0]
+link AC01 to UC03--><g id="link_AC01_UC03"><path d="M84.16,354.38 C115.17,309.11 165.11,236.89 171,232.5 C183.64,223.07 198.85,215.94 213.85,210.59 " fill="none" id="AC01-to-UC03" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="218.92,208.84,209.108,207.9888,214.1925,210.4682,211.7131,215.5527,218.92,208.84" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[4b3cd1511a17474d4530f13178f3c99e]
+link AC01 to UC04--><g id="link_AC01_UC04"><path d="M111.04,398.66 C139.61,403.19 175.62,408.89 207.09,413.87 " fill="none" id="AC01-to-UC04" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="212.1,414.67,203.8268,409.3264,207.1601,413.8968,202.5897,417.2301,212.1,414.67" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[cb8af25ad0fdd67f655bb4a1788ebc47]
+link AC01 to UC05--><g id="link_AC01_UC05"><path d="M109.62,426.5 C128.31,438.94 150.08,452.3 171,462.5 C186.24,469.93 203.32,476.59 219.37,482.18 " fill="none" id="AC01-to-UC05" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="224.31,483.88,217.1031,477.1673,219.5825,482.2518,214.498,484.7312,224.31,483.88" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[4785fac8ba9ac51350eced0e2e7f154e]
+link AC01 to UC06--><g id="link_AC01_UC06"><path d="M77.91,426.59 C96.9,460.38 129.55,509.98 171,539.5 C184.41,549.05 200.54,556.08 216.25,561.22 " fill="none" id="AC01-to-UC06" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="221.11,562.75,213.7416,556.2149,216.3442,561.2375,211.3217,563.8401,221.11,562.75" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[212f33422fc594d13848d7fdc35a2478]
+link AC01 to UC07--><g id="link_AC01_UC07"><path d="M68.97,426.74 C83.33,474.97 115.04,560.02 171,610.5 C180.68,619.23 192.36,626.22 204.44,631.79 " fill="none" id="AC01-to-UC07" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="209.27,633.94,202.666,626.6333,204.6998,631.912,199.4211,633.9457,209.27,633.94" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[0f968de6f5f0027ef8214ec38857dc1c]
+link AC01 to UC08--><g id="link_AC01_UC08"><path d="M86.4,354.44 C94.9,342.14 103.92,328.06 111,314.5 C145.39,248.66 118.45,211 171,158.5 C180.22,149.29 191.67,142.06 203.67,136.39 " fill="none" id="AC01-to-UC08" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="208.47,134.22,198.6215,134.3028,203.9182,136.289,201.9319,141.5857,208.47,134.22" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[0fe232f794e62694c1e8472b052c7b1b]
+link UC08 to UCS0801--><g id="link_UC08_UCS0801"><path d="M347.94,97.54 C391.46,84.94 448.83,68.32 494.69,55.04 " fill="none" id="UC08-to-UCS0801" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="499.65,53.6,489.89,52.28,494.85,55,492.13,59.96,499.65,53.6" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[5de234f10e204b14c25c1f4dea9e0b22]
+link UC08 to UCS0802--><g id="link_UC08_UCS0802"><path d="M389.66,116.5 C415.83,116.5 443.77,116.5 469.73,116.5 " fill="none" id="UC08-to-UCS0802" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="474.89,116.5,465.89,112.5,469.89,116.5,465.89,120.5,474.89,116.5" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[4e91ead5a2f422cdbba4a704cf9f1344]
+link UC08 to UCS0803--><g id="link_UC08_UCS0803"><path d="M349.4,135.18 C394.59,147.81 454.2,164.46 500.44,177.37 " fill="none" id="UC08-to-UCS0803" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="#181818" points="505.44,178.77,497.8456,172.499,500.6238,177.4266,495.6962,180.2048,505.44,178.77" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[e64cc4390803eab82ed8af3227a7c128]
 @startuml
-left to right direction
 skinparam monochrome true
-skinparam defaultFontSize 12
 skinparam componentStyle uml2
-skinparam defaultFontName Helvetica
+skinparam defaultFont {
+    Size 12
+    Name Helvetica
+}
+left to right direction
 
 actor :AC01 Studierender: as AC01
 actor :AC02 Dozent: as AC02
 actor :AC03 Mitarbeiter: as AC03
+' actor :AC04 Redakteur: as AC04
 
-(UC01 Stundenplan abrufen) as (UC06)
-(UC02 Raumsuche) as (UC02)
-(UC03 Informieren über Professoren) as (UC03)
-(UC04 Studiumsfortschritt einsehen) as (UC04)
-(UC05 Mensaplan abrufen) as (UC05)
-(UC06 Lernplattform aufrufen) as (UC11)
-(UC07 Anlegen einer Gruppe) as (UC07)
-(UC08 Beitreten in eine Gruppe) as (UC08)
-(UC09 Kommunikation in einer Gruppe) as (UC09)
-(UCS09-01 Schreiben in einer Gruppe) as (UCS0901) << Slice >>
-(UCS09-02 Lesen in einer Gruppe) as (UCS0902) << Slice >>
-(UC10 Neuigkeiten beziehen) as (UC10)
+' rectangle "SYS03 / SYS04" {
+(UC01 Stundenplan abrufen) as (UC01)
+(UC02 Veranstaltung exportieren) as (UC02)
+(UC03 Mensaplan abrufen) as (UC03)
+(UC04 Quizfrage ansehen) as (UC04)
+(UC05 Quizfrage beantworten) as (UC05)
+(UC06 Statistik ansehen) as (UC06)
+(UC07 Informieren über Professoren) as (UC07)
+(UC08 Anwendung personalisieren) as (UC08)
+(UCS08-01 Unverträglichkeiten erfassen) as (UCS0801) << Slice >>
+(UCS08-02 Semester einstellen) as (UCS0802) << Slice >>
+(UCS08-03 Statusgruppe einstellen) as (UCS0803) << Slice >>
 
+
+'}
+
+AC03 - -> (UC03)
+AC03 - -> (UC08)
+AC02 - -> (UC01)
+AC02 - -> (UC02)
+AC02 - -> (UC03)
+AC02 - -> (UC08)
+AC01 - -> (UC01)
 AC01 - -> (UC02)
 AC01 - -> (UC03)
 AC01 - -> (UC04)
 AC01 - -> (UC05)
 AC01 - -> (UC06)
+AC01 - -> (UC07)
 AC01 - -> (UC08)
-AC01 - -> (UC09)
-(UCS0901) - -> (UC09)
-(UCS0902) - -> (UC09)
-AC01 - -> (UCS0902)
-AC01 - -> (UC10)
-AC01 - -> (UC11)
-AC02 - -> (UC02)
-AC02 - -> (UC05)
-AC02 - -> (UC06)
-AC02 - -> (UC07)
-AC02 - -> (UC08)
-AC02 - -> (UC09)
-AC02 - -> (UCS0901)
-AC02 - -> (UCS0902)
-AC02 - -> (UC10)
-AC02 - -> (UC11)
-AC03 - -> (UC02)
-AC03 - -> (UC05)
-AC03 - -> (UC10)
+UC08 - -> (UCS0801) 
+UC08 - -> (UCS0802) 
+UC08 - -> (UCS0803) 
 
 @enduml
 
-PlantUML version 1.2019.05(Sat Apr 20 18:45:36 CEST 2019)
+@startuml
+skinparam monochrome true
+skinparam componentStyle uml2
+skinparam defaultFont {
+    Size 12
+    Name Helvetica
+}
+left to right direction
+
+actor :AC01 Studierender: as AC01
+actor :AC02 Dozent: as AC02
+actor :AC03 Mitarbeiter: as AC03
+
+(UC01 Stundenplan abrufen) as (UC01)
+(UC02 Veranstaltung exportieren) as (UC02)
+(UC03 Mensaplan abrufen) as (UC03)
+(UC04 Quizfrage ansehen) as (UC04)
+(UC05 Quizfrage beantworten) as (UC05)
+(UC06 Statistik ansehen) as (UC06)
+(UC07 Informieren über Professoren) as (UC07)
+(UC08 Anwendung personalisieren) as (UC08)
+(UCS08-01 Unverträglichkeiten erfassen) as (UCS0801) << Slice >>
+(UCS08-02 Semester einstellen) as (UCS0802) << Slice >>
+(UCS08-03 Statusgruppe einstellen) as (UCS0803) << Slice >>
+
+
+
+AC03 - -> (UC03)
+AC03 - -> (UC08)
+AC02 - -> (UC01)
+AC02 - -> (UC02)
+AC02 - -> (UC03)
+AC02 - -> (UC08)
+AC01 - -> (UC01)
+AC01 - -> (UC02)
+AC01 - -> (UC03)
+AC01 - -> (UC04)
+AC01 - -> (UC05)
+AC01 - -> (UC06)
+AC01 - -> (UC07)
+AC01 - -> (UC08)
+UC08 - -> (UCS0801) 
+UC08 - -> (UCS0802) 
+UC08 - -> (UCS0803) 
+
+@enduml
+
+PlantUML version 1.2022.2(Sat Mar 05 17:30:19 CET 2022)
 (GPL source distribution)
-Java Runtime: Java(TM) SE Runtime Environment
-JVM: Java HotSpot(TM) 64-Bit Server VM
-Java Version: 1.8.0_131-b11
-Operating System: Mac OS X
-OS Version: 10.14.4
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
 Default Encoding: UTF-8
 Language: de
 Country: DE

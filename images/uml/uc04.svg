@@ -1,23 +1,21 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="187px" preserveAspectRatio="none" style="width:420px;height:187px;" version="1.1" viewBox="0 0 420 187" width="420px" zoomAndPan="magnify"><defs><filter height="300%" id="f4ft7xcp6xjpz" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><ellipse cx="209.5" cy="20" fill="#000000" filter="url(#f4ft7xcp6xjpz)" rx="10" ry="10" style="stroke: none; stroke-width: 1.0;"/><rect fill="#F8F8F8" filter="url(#f4ft7xcp6xjpz)" height="32" rx="12.5" ry="12.5" style="stroke: #383838; stroke-width: 1.5;" width="143" x="138" y="50"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="123" x="148" y="69.2402">Nutzer identifiziert sich</text><rect fill="#F8F8F8" filter="url(#f4ft7xcp6xjpz)" height="32" rx="12.5" ry="12.5" style="stroke: #383838; stroke-width: 1.5;" width="399" x="10" y="102"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="379" x="20" y="121.2402">Nutzer bekommt Informationen über den Studiumsfortschritt angezeigt</text><ellipse cx="209.5" cy="165" fill="#FFFFFF" filter="url(#f4ft7xcp6xjpz)" rx="11" ry="11" style="stroke: #000000; stroke-width: 1.0;"/><ellipse cx="209.5" cy="165" fill="#000000" rx="6" ry="6" style="stroke: #7F7F7F; stroke-width: 1.0;"/><line style="stroke: #383838; stroke-width: 1.5;" x1="209.5" x2="209.5" y1="30" y2="50"/><polygon fill="#383838" points="205.5,40,209.5,50,213.5,40,209.5,44" style="stroke: #383838; stroke-width: 1.0;"/><line style="stroke: #383838; stroke-width: 1.5;" x1="209.5" x2="209.5" y1="82" y2="102"/><polygon fill="#383838" points="205.5,92,209.5,102,213.5,92,209.5,96" style="stroke: #383838; stroke-width: 1.0;"/><line style="stroke: #383838; stroke-width: 1.5;" x1="209.5" x2="209.5" y1="134" y2="154"/><polygon fill="#383838" points="205.5,144,209.5,154,213.5,144,209.5,148" style="stroke: #383838; stroke-width: 1.0;"/><!--
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="135px" preserveAspectRatio="none" style="width:178px;height:135px;background:#FFFFFF;" version="1.1" viewBox="0 0 178 135" width="178px" zoomAndPan="magnify"><defs/><g><ellipse cx="89" cy="20" fill="#222222" rx="10" ry="10" style="stroke:#222222;stroke-width:1.0;"/><rect fill="#F1F1F1" height="32" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="156" x="11" y="50"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="136" x="21" y="69.2402">Quizfrage wird angezeigt</text><ellipse cx="89" cy="113" rx="11" ry="11" style="stroke:#222222;stroke-width:1.0;fill:none;"/><ellipse cx="89" cy="113" fill="#222222" rx="6" ry="6" style="stroke:#111111;stroke-width:1.0;"/><line style="stroke:#181818;stroke-width:1.0;" x1="89" x2="89" y1="30" y2="50"/><polygon fill="#181818" points="85,40,89,50,93,40,89,44" style="stroke:#181818;stroke-width:1.0;"/><line style="stroke:#181818;stroke-width:1.0;" x1="89" x2="89" y1="82" y2="102"/><polygon fill="#181818" points="85,92,89,102,93,92,89,96" style="stroke:#181818;stroke-width:1.0;"/><!--MD5=[de6a5c2f28fa821694c1b05460aaca44]
 @startuml
 skinparam monochrome true
-skinparam defaultFontSize 12
 skinparam componentStyle uml2
-skinparam defaultFontName Helvetica
+skinparam defaultFont {
+    Size 12
+    Name Helvetica
+}
 
 start
-:Nutzer identifiziert sich;
-:Nutzer bekommt Informationen über den Studiumsfortschritt angezeigt;
+:Quizfrage wird angezeigt;
 stop
 @enduml
 
-PlantUML version 1.2019.05(Sat Apr 20 18:45:36 CEST 2019)
+PlantUML version 1.2022.2(Sat Mar 05 17:30:19 CET 2022)
 (GPL source distribution)
-Java Runtime: Java(TM) SE Runtime Environment
-JVM: Java HotSpot(TM) 64-Bit Server VM
-Java Version: 1.8.0_131-b11
-Operating System: Mac OS X
-OS Version: 10.14.4
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
 Default Encoding: UTF-8
 Language: de
 Country: DE
