@@ -64,21 +64,42 @@ Auch bei jedem Neustart der App sind die Filtereinstellungen aktiv.
 
 Akzeptiert
 
-### ADR04 Stundenpläne nach Semester
+### ADR04 Veranstaltungslisten nach Semester
 
 ##### Kontext
 
-Über die App lassen sich Stundenpläne für das Studium einsehen.
+Über die App lassen sich Veranstaltungslisten für das Studium einsehen.
 
 ##### Entscheidungsbeschreibung
 
-Es wird jeweils der Stundenplan für das in den Einstellungen gewählte
-Semester angezeigt.
+Es wird jeweils die Veranstaltungsliste für das in den Einstellungen
+gewählte Semester angezeigt.
 
 ##### Konsequenzen
 
 Studierende, die nicht mehr im „Plan” sind, müssen ggfs. häufiger in den
 Einstellungen das Semester wechseln.
+
+##### Status
+
+Abgelöst
+
+### ADR05 Alle Veranstaltungen des Studiengangs werden angezeigt
+
+##### Kontext
+
+Über die App lassen sich Veranstaltungslisten für das Studium einsehen.
+
+##### Entscheidungsbeschreibung
+
+Es werden alle Veranstaltungen des Studiengangs angezeigt. Zur einfachen
+Bedienung wird eine Filterfunktion bereitgestellt.
+
+##### Konsequenzen
+
+Es werden mehr Veranstaltungen angezeigt als für das aktuelle Semester
+nötig. Durch Filter lassen sich effizient die nötigen Veranstaltungen
+finden.
 
 ##### Status
 

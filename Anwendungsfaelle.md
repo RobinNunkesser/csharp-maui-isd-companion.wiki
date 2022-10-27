@@ -16,7 +16,7 @@ verwendet:
 
 Die Personas PER01-PER07 sind für die zu erstellende App Non-Personas.
 
-### UC01 Stundenplan abrufen (Quellen: DOC01, SH02; Akteure: AC01, AC02)
+### UC01 Veranstaltungsliste einsehen (Quellen: DOC01, SH02; Akteure: AC01, AC02)
 
 ##### Vorbedingung
 
@@ -25,6 +25,10 @@ Keine
 ##### Standardablauf
 
 ![](images/uml/uc01.svg)
+
+##### Alternativer Ablauf
+
+![](images/uml/uc01a1.svg)
 
 ##### Nachbedingungen
 
@@ -207,8 +211,7 @@ Veränderte Einstellung wird persistiert.
 Jede Einstellung sollte in einem eigenen Slice umgesetzt werden:
 
 -   UCS08-01 Unverträglichkeiten erfassen
--   UCS08-02 Semester einstellen
--   UCS08-03 Statusgruppe einstellen
+-   UCS08-02 Statusgruppe einstellen
 
 ##### US08-01 Filterung des Essensangebots nach Kriterien
 
@@ -216,9 +219,3 @@ Christian hält momentan eine spezielle Diät ein. Außerdem hat er eine
 Unverträglichkeit. Damit nur für ihn passende Gerichte und die korrekten
 Preise angezeigt werden, erfasst er seine Unverträglichkeiten und seine
 Statusgruppe.
-
-##### US08-02 Anzeige des passenden Stundenplans
-
-Nadine hat den größten Teil ihres Studiums bisher gemäß vorgeschlagenem
-Stundenplan absolviert. Auch dieses Semester möchte sie dies fortführen
-und stellt daher das passende Semester ein.

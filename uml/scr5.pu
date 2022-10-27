@@ -20,32 +20,9 @@ footer Low-fi prototype (wireframe)
     .
     .
     .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
-    .
     .      
 }
-{/ Stundenplan | Mensa | Quiz | Profs | <b> Einstellungen }
+{/ Kurse | Mensa | Quiz | Profs | <b> <&cog> }
 }
 
 @endsalt
