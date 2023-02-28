@@ -1,1 +1,0 @@
-Während der Konzeption werden Entscheidungen getroffen, die teilweise begründet festgehalten werden sollten. Dies dient der Erläuterung und der leichteren Einarbeitung.

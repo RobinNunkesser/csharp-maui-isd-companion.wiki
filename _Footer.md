@@ -1,1 +1,0 @@
-[Home](Home) | [Anforderungsquellen](Anforderungsquellen) | [Kontext](Kontext) | [Entwurfsentscheidungen](ADR) | [Glossar](Glossar) 

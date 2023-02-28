@@ -1,7 +1,0 @@
-@startuml
-
-start
-:Quizfrage wird angezeigt;
-stop
-@enduml
-

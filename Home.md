@@ -1,1 +1,0 @@
-Dieses Wiki beinhaltet einerseits das Konzept der ISD Companion App, andererseits dient es als Vorlage für Lehrveranstaltungen zum Buch [„App Engineering”](https://www.bod.de/buchshop/catalogsearch/result/index/?q=Robin+Nunkesser). Daher gibt es ergänzend [Erläuterungen](_Home).
